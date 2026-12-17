@@ -10,7 +10,7 @@ origin: ai_assisted
 author: 踏雪科技 CrossNow
 reviewer: 李笑非
 related_product: summer-ai
-status: published
+status: draft
 published_at: 2026-12-17
 channels: [website, wechat_mp]
 ---
