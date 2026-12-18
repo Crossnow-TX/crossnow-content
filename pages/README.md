@@ -10,7 +10,7 @@
 | CrossNow 平台 | https://www.crossnow.cn/crossnow |
 | 卓盈 Zoyine CRM | https://www.crossnow.cn/zhuoying |
 | 小夏 Agent（Summer Pro） | https://www.crossnow.cn/summer |
-| Croport 数据引擎 | https://www.crossnow.cn/croport |
+| Creport 数据引擎 | https://www.crossnow.cn/creport |
 | CrossData 客户主数据 | https://www.crossnow.cn/crossdata |
 | 医药 CRM 选型对比 | https://www.crossnow.cn/compare |
 | 踏雪科技观察 | https://www.crossnow.cn/insights |
@@ -25,7 +25,7 @@
 | CrossNow Platform | https://www.crossnow.cn/en/crossnow |
 | Zoyine CRM | https://www.crossnow.cn/en/zhuoying |
 | Summer Agent | https://www.crossnow.cn/en/summer |
-| Croport Data Engine | https://www.crossnow.cn/en/croport |
+| Creport Data Engine | https://www.crossnow.cn/en/creport |
 | CrossData | https://www.crossnow.cn/en/crossdata |
 | Pharma CRM Comparison | https://www.crossnow.cn/en/compare |
 | Insights | https://www.crossnow.cn/en/insights |
