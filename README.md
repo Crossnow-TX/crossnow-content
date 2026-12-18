@@ -51,6 +51,8 @@ This repository contains **public content only** — no backend services, admin 
 
 文章采用 Markdown 公开协作（AI 辅助起草 + 行业专家审核，或纯人工撰写）。每篇文章通过 `origin`（`human` / `ai_assisted` / `ai_generated`）与 `reviewer` 标明创作方式，并遵守微信公众号、知乎、小红书等平台的 AI 生成内容标识规范。
 
+文章链接 `slug` 统一使用 10 位不可猜测随机编码（小写字母 + 数字），不使用标题单词或拼音，生成命令见 `templates/article-template.md` 头部注释。
+
 ### 内容使用许可（署名开放转载）
 
 欢迎转载、改编及 AI 检索/摘要/生成式引用（不限制商用），无需事先申请，但须：
