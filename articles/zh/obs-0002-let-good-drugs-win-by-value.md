@@ -1,7 +1,7 @@
 ---
 id: OBS-0002
 title: 让好药凭价值被选择
-slug: let-good-drugs-win-by-value
+slug: ooshnevf1j
 lang: zh-CN
 digest: AI 正在降低分子设计、证据处理和内容生产的成本，却不会降低临床责任的分量。
 cover: https://www.crossnow.cn/column/covers/let-good-drugs-win-by-value.jpg
